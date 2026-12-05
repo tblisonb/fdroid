@@ -1,0 +1,3 @@
+Needs server 1.3.0 or later. Update the server first.
+
+- Link files a device already has after pairing it again (app 1.4.1)
